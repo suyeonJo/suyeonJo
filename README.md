@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://suyeonjo.github.io/"><img src="./assets/badges/portfolio.svg" width="156" height="38" alt="웹 포트폴리오 보기"></a>
-  <a href="#대표-프로젝트"><img src="./assets/badges/projects.svg" width="144" height="38" alt="대표 프로젝트 보기"></a>
+  <a href="#user-content-대표-프로젝트"><img src="./assets/badges/projects.svg" width="144" height="38" alt="대표 프로젝트 보기"></a>
 </p>
 
 ## 핵심 역량
