@@ -1,0 +1,79 @@
+{
+  "title": "구현 경험으로 보는 3D 역량 지도",
+  "description": "직접 구현한 기술을 적용 프로젝트와 검증 결과에 연결합니다.",
+  "areas": [
+    {
+      "id": "agent",
+      "title": "에이전트 설계",
+      "tools": [
+        "LangGraph · RAG · Tool Calling",
+        "State · FastAPI"
+      ],
+      "evidence": [
+        "Amore-Fit: 후보 선정 → 문서 작성",
+        "AI TOP 100: 조회·계산·접수"
+      ],
+      "result_label": "Amore-Fit · 팀 프로젝트 성과",
+      "result": "우수상 · 전체 2위 / 부문 1위",
+      "links": [
+        {
+          "name": "Amore-Fit",
+          "url": "https://suyeonjo.github.io/#amore-fit"
+        },
+        {
+          "name": "AI TOP 100",
+          "url": "https://suyeonjo.github.io/#ai-top-100"
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "title": "검증과 가드레일",
+      "tools": [
+        "코드 검증 · 재시도 · 자체 평가",
+        "실행 전 사용자 확인 · 정보 최소화"
+      ],
+      "evidence": [
+        "우리동네 리포트·가게그림: 검증·재작성",
+        "AI TOP 100: 공개 사례 15건 자체 평가"
+      ],
+      "result_label": "AI TOP 100 · 제출 직전 자체 평가",
+      "result": "14건 통과 · 1건 부분 통과",
+      "links": [
+        {
+          "name": "우리동네 리포트",
+          "url": "https://suyeonjo.github.io/#my-town-report"
+        },
+        {
+          "name": "가게그림",
+          "url": "https://suyeonjo.github.io/#gagegrim"
+        },
+        {
+          "name": "AI TOP 100",
+          "url": "https://suyeonjo.github.io/#ai-top-100"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "데이터 엔지니어링",
+      "tools": [
+        "Kafka · PyFlink",
+        "PostgreSQL · Elasticsearch"
+      ],
+      "evidence": [
+        "ReDay · 진행 중",
+        "실시간 스트림 처리 · 저장소 정합성"
+      ],
+      "result_label": "완료한 처리량 개선 실험",
+      "result": "1,577 → 6,098건/초",
+      "links": []
+    }
+  ],
+  "sources": [
+    "https://suyeonjo.github.io/#amore-fit",
+    "https://suyeonjo.github.io/#my-town-report",
+    "https://suyeonjo.github.io/#ai-top-100",
+    "https://suyeonjo.github.io/#gagegrim"
+  ]
+}
