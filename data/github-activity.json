@@ -2,7 +2,7 @@
   "username": "suyeonJo",
   "as_of": "2026-12-08",
   "source_url": "https://github.com/users/suyeonJo/contributions?from=2026-01-01&to=2026-12-08",
-  "total_contributions": 25,
+  "total_contributions": 33,
   "days": [
     {
       "date": "2026-01-01",
@@ -986,7 +986,7 @@
     },
     {
       "date": "2026-07-16",
-      "level": 2,
+      "level": 4,
       "count": 3
     },
     {
@@ -1701,7 +1701,7 @@
     },
     {
       "date": "2026-12-06",
-      "level": 2,
+      "level": 3,
       "count": 2
     },
     {
@@ -1712,7 +1712,7 @@
     {
       "date": "2026-12-08",
       "level": 4,
-      "count": 6
+      "count": 14
     }
   ]
 }
